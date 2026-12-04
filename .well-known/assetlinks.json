@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": 
+"android_app",
+        "package_name": "io.github.nezgg.twa",
+        "sha256_cert_fingerprints": ["2E:93:08:1E:A7:D9:92:43:4D:8C:A0:B1:5B:8A:4E:1C:43:90:08:7F:FA:DB:76:1F:C8:93:99:82:AC:1C:D0:D5"]
+      }
+    }]
